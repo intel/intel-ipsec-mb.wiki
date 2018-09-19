@@ -31,3 +31,5 @@ describe a few versions of optimized code with performance data.
 
 [AES-GCM for Efficient Authenticated Encryption – Ending the Reign of HMAC-SHA-1?](doc/gueron.pdf)
 Workshop on Real-World Cryptography Stanford University Jan. 9-11, 2013
+
+[Optimized Galois-Counter Mode on Intel® Architecture Processors](doc/optimized-gcm-implementation.pdf)
