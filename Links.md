@@ -9,6 +9,4 @@
 * [Intel® Architecture Code Analyzer](https://software.intel.com/en-us/articles/intel-architecture-code-analyzer/)
 * [NASM](https://www.nasm.us/)
 * [Emacs Wiki](https://www.emacswiki.org/)
-
-
-
+* [checksec.sh](http://trapkit.de/tools/checksec.html)
