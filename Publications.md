@@ -33,3 +33,6 @@ describe a few versions of optimized code with performance data.
 Workshop on Real-World Cryptography Stanford University Jan. 9-11, 2013
 
 [Optimized Galois-Counter Mode on Intel® Architecture Processors](doc/optimized-gcm-implementation.pdf)
+
+[Software Optimizations for DES](https://link.springer.com/content/pdf/10.1007%2F978-3-319-77028-4_21.pdf)
+This paper describes some software optimizations for the classical Data Encryption Standard (DES) cipher DES applicable for modern processor architectures that have SIMD instructions. Performance is gained by processing several messages in parallel, compared to processing single messages serially. An added value that the proposed optimizations offer is that the resulting implementations are also side channel protected, unlike other implementations that are found in open source libraries. For comparison, when measured on the latest Intel server processor (Architecture Codename Skylake), our side channel safe implementation is 3.2× faster than that of OpenSSL.
