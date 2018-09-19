@@ -1,4 +1,5 @@
 # Articles/Resources
+* [Intel® Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/)
 * [Intel® ISA Extensions](https://software.intel.com/en-us/isa-extensions)
 * [Intel® 64 and IA-32 Architectures Software Developer Manuals](https://software.intel.com/en-us/articles/intel-sdm)
 * [AES-GCM Encryption Performance on Intel® Xeon® E5 v3 Processors](https://software.intel.com/en-us/articles/aes-gcm-encryption-performance-on-intel-xeon-e5-v3-processors)
