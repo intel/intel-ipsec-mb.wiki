@@ -7,6 +7,8 @@
 * [Wikipedia/HMAC](https://en.wikipedia.org/wiki/HMAC)
 * [Wikipedia/Karatsuba algorithm](https://en.wikipedia.org/wiki/Karatsuba_algorithm)
 * [Agner Fog Research/Software Optimizations](https://www.agner.org/optimize/)
+* [Accelerate SHA256 up to 8x (over 3 GB/s per core) with AVX512](https://blog.minio.io/accelerate-sha256-up-to-8x-over-3-gb-s-per-core-with-avx512-a0b1d64f78f)
+* [From The Desk Of The CTO: Upgrade To Skylake For 2X vRouter IPsec VPN Performance](https://www.6wind.com/from-the-desk-of-the-cto-upgrade-to-skylake-for-2x-vrouter-ipsec-vpn-performance/)
 
 # Tools
 * [Intel® Software Development Emulator](https://software.intel.com/en-us/articles/intel-software-development-emulator)
@@ -16,9 +18,10 @@
 * [GDB Command Reference](http://visualgdb.com/gdbreference/commands)
 * [checksec.sh](http://trapkit.de/tools/checksec.html)
 
-# Interesting or Related Projects
+# Interesting and/or Related
+* [DPDK » Crypto Device Drivers » 2. AESN-NI Multi Buffer Crypto Poll Mode Driver](https://doc.dpdk.org/guides/cryptodevs/aesni_mb.html)
 * [ISA-L Crypto](https://github.com/01org/isa-l_crypto)
 * [Intelligent Storage Acceleration Library ISA-L](https://github.com/01org/isa-l)
 * [Intel(R) RDT Software Package](https://github.com/intel/intel-cmt-cat)
 * [CRC Computation Library](https://github.com/intel/soft-crc)
-
+* [6WINDGate Processor SDK » Intel Multi-Buffer Crypto » Overview](https://doc.6wind.com/6wg-mds/processor-sdk/crypto-multibuffer/overview.html)
