@@ -20,6 +20,7 @@
 
 # Interesting and/or Related
 * [DPDK » Crypto Device Drivers » 2. AESN-NI Multi Buffer Crypto Poll Mode Driver](https://doc.dpdk.org/guides/cryptodevs/aesni_mb.html)
+* [Intel® Multi-buffer Crypto for IPsec on DPDK - Get Started](https://software.intel.com/en-us/videos/intel-multi-buffer-crypto-for-ipsec-on-dpdk-get-started)
 * [ISA-L Crypto](https://github.com/01org/isa-l_crypto)
 * [Intelligent Storage Acceleration Library ISA-L](https://github.com/01org/isa-l)
 * [Intel(R) RDT Software Package](https://github.com/intel/intel-cmt-cat)
