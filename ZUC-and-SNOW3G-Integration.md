@@ -4,13 +4,23 @@ The three algorithms are supported in [DPDK](https://www.dpdk.org/) and since **
 
 intel-ipsec-mb also provides multiple algorithm implementations for GCM and AESNI DPDK polled mode drivers.
 
-### Further development and maintenance of ZUC, SNOW3G and KASUMI implementation will only take place within intel-ipsec-mb library.
+Further development and maintenance of ZUC, SNOW3G and KASUMI implementations will only take place within intel-ipsec-mb library.
+
+***
+
+**Q:** Does DPDK 20.02 use intel-ipsec-mb to provide ZUC, KASUMI and SNOW3G?
+
+**A:** Yes, it does. All subsequent DPDK release versions will do the same.
 
 ***
 
 **Q:** What if I use DPDK 19.11? Can I use intel-ipsec-mb to provide SNOW3G and ZUC?
 
 **A:** Yes, DPDK 19.11 ZUC and SNOW3G polled mode drivers can be patched to use intel-ipsec-mb.
+* ZUC: http://patches.dpdk.org/patch/64911/
+* KASUMI:  http://patches.dpdk.org/patch/64912/
+* SNOW3G: http://patches.dpdk.org/patch/64913/
+
 
 ***
 
