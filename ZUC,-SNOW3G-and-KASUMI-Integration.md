@@ -14,9 +14,10 @@ Further development and maintenance of ZUC, SNOW3G and KASUMI implementations wi
 
 ***
 
-**Q:** What if I use DPDK 19.11? Can I use intel-ipsec-mb to provide SNOW3G and ZUC?
+**Q:** What if I use DPDK 19.11? Can I use intel-ipsec-mb to provide SNOW3G, ZUC and KASUMI?
 
-**A:** Yes, DPDK 19.11 ZUC and SNOW3G polled mode drivers can be patched to use intel-ipsec-mb.
+**A:** Yes, DPDK 19.11 SNOW3G, ZUC and KASUMI poll mode drivers can be patched to use intel-ipsec-mb.
+Make sure to apply the following patches in this order to avoid extra conflicts.
 * ZUC: http://patches.dpdk.org/patch/64911/
 * KASUMI:  http://patches.dpdk.org/patch/64912/
 * SNOW3G: http://patches.dpdk.org/patch/64913/
@@ -26,5 +27,12 @@ Further development and maintenance of ZUC, SNOW3G and KASUMI implementations wi
 
 **Q:** What if I use DPDK 18.11? Can I use intel-ipsec-mb to provide SNOW3G and ZUC?
 
-**A:** We are currently analyzing this case. Please contact us if there is a need for such support.
+**A:** Yes, DPDK 18.11 SNOW3G, ZUC and KASUMI poll mode drivers can be patched to use intel-ipsec-mb.
+Make sure to apply the following patches in this order to avoid extra conflicts. 
+* ZUC: http://patches.dpdk.org/patch/66304/
+* SNOW3G:  http://patches.dpdk.org/patch/66305/
+* KASUMI: http://patches.dpdk.org/patch/66306/
 
+In addition, there are two extra patches to support version 0.53 in AESNI MB/GCM PMDs, supporting other TLS algorithms:
+* AESNI MB PMD: http://patches.dpdk.org/patch/66307/
+* AESNI GCM PMD: http://patches.dpdk.org/patch/66308/
