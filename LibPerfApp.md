@@ -10,6 +10,7 @@
 -	See `./ipsec_perf -h` for more information
 -	Use `ipsec_diff_tool.py` to compare two result files `./ipsec_diff_tool.py file_1.txt file_2.txt`
 -	To display results in form of a linear equation (slope & intercept): `./ipsec_diff_tool.py -a file_1.txt`
+-	The performance of a specific algorithm can be benchmarked using --cipher-algo, --hash-algo and --aead-algo.
 
 # Windows
 ## Steps to compile LibPerfApp tools:
@@ -24,3 +25,5 @@
 -	See `ipsec_perf.exe -h` for more information
 -	Use `ipsec_diff_tool.py` to compare two result files `ipsec_diff_tool.py file_1.txt file_2.txt`
 -	To display results in form of a linear equation (slope & intercept): `ipsec_diff_tool.py -a file_1.txt`
+-	The performance of a specific algorithm can be benchmarked using --cipher-algo, --hash-algo and --aead-algo.
+
