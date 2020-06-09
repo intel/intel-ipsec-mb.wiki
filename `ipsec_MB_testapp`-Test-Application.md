@@ -1,7 +1,7 @@
 # Linux
 ## Install the library
 - Use standard OS installer to install "intel-ipsec-mb" (`apt`, `dnf` etc.)
-- Alternatively, install the library from a tarball following the instructions from [README](https://github.com/intel/intel-ipsec-mb#7-installation) 
+- Alternatively, install the library from a tarball following the instructions from [README](https://github.com/intel/intel-ipsec-mb\#7-installation)
 ## Steps to compile the tool
 - Versions > v0.54: `cd test` and `make`
 - Versions <= v0.54: `cd LibTestApp` and `make`
@@ -16,7 +16,7 @@ The tool exercises a number of cryptographic operations and prints overall test 
 See `./ipsec_MB_testapp -h` for more information.
 # Windows
 ## Install the library
-- Install from source following the instructions from [README](https://github.com/intel/intel-ipsec-mb#7-
+- Install from source following the instructions from [README](https://github.com/intel/intel-ipsec-mb\#7-installation)
 ## Steps to compile the tool
 - Versions > v0.54: `cd test` and `nmake /f win_x64.mak`
 - Versions <= v0.54: `cd LibTestApp` and `nmake /f win_x64.mak`
