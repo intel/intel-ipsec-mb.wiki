@@ -11,6 +11,7 @@
 Examples:
 - On Intel® Xeon® E5 v4 processors without AVX512: `./ipsec_MB_testapp --no-avx512`
 - On Intel® Atom® processors with SSE support only: `./ipsec_MB_testapp --no-avx512 --no-avx2 --no-avx`
+- On any Intel® processor: `./ipsec_MB_testapp --auto-detect`
 
 The tool exercises a number of cryptographic operations and prints overall test result "PASS" or "FAIL".
 See `./ipsec_MB_testapp -h` for more information.
@@ -26,6 +27,7 @@ See `./ipsec_MB_testapp -h` for more information.
 Examples:
 - On Intel® Xeon® E5 v4 processors without AVX512: `ipsec_MB_testapp.exe --no-avx512`
 - On Intel® Atom® processors with SSE support only: `ipsec_MB_testapp.exe --no-avx512 --no-avx2 --no-avx`
+- On any Intel® processor: `ipsec_MB_testapp.exe --auto-detect`
 
 The tool exercises a number of cryptographic operations and prints overall test result "PASS" or "FAIL".
 See `ipsec_MB_testapp.exe -h` for more information.
