@@ -11,21 +11,24 @@ The design of AES-CBC encryption specifies that every block to be encrypted has 
 AES-CBC decryption does not have the same dependency as encryption. For this reason, decryption can be done using a single-buffer implementation to decrypt multiple blocks of a single buffer in parallel. Every job submitted is processed and returned immediately. No job scheduling is required.
 
 ## API Usage
-Below is a sample application to demonstrate how to use of AES-CBCS in 1:9 pattern and also to highlight the order that jobs are submitted and returned. In this example, the SSE implementation is used. This implementation supports processing 4 buffers in parallel for encryption by setting the following job (IMB_JOB structure) fields:  
-`cipher_mode = IMB_CIPHER_CBCS_1_9`  
-`cipher_direction = IMB_DIR_ENCRYPT`  
-`chain_order = IMB_ORDER_CIPHER_HASH `   
-  
-For decryption, set the job fields to:  
-`cipher_mode = IMB_CIPHER_CBCS_1_9`  
-`cipher_direction = IMB_DIR_DECRYPT`  
-`chain_order = IMB_ORDER_HASH_CIPHER`    
+Below is a sample application to demonstrate how to use of AES-CBCS in 1:9 pattern and also to highlight the order that jobs are submitted and returned. In this example, the SSE implementation is used. This implementation supports processing 4 buffers in parallel for encryption by setting the following job ([IMB_JOB](https://github.com/intel/intel-ipsec-mb/blob/3967a04e79252c3c1dbe2386094d5486d33e7330/lib/intel-ipsec-mb.h#L271) structure) fields:  
+``` C
+cipher_mode = IMB_CIPHER_CBCS_1_9 
+cipher_direction = IMB_DIR_ENCRYPT 
+chain_order = IMB_ORDER_CIPHER_HASH
+```
 
-Other IMB_JOB fields of note:   
-`hash_alg ` should be set to IMB_AUTH_NULL if no authentication is being performed. In this case the chain_order field does not matter.  
-`msg_len_to_cipher_in_bytes`set to the full length of the buffer to be processed.  
+For decryption, set the job fields to:  
+``` C
+cipher_mode = IMB_CIPHER_CBCS_1_9
+cipher_direction = IMB_DIR_DECRYPT
+chain_order = IMB_ORDER_HASH_CIPHER  
+```
+Other `IMB_JOB` fields of note:   
+`hash_alg ` set to IMB_AUTH_NULL if no authentication is being performed. In this case the chain_order field does not matter.  
+`msg_len_to_cipher_in_bytes` set to the full length of the buffer to be processed.  
 `src` pointer to first block to be encrypted/decrypted.  
-`dst` pointer to output buffer (CBCS assumes in place processing (i.e. same in/out buffer)  
+`dst` pointer to output buffer (CBCS assumes in-place processing (i.e. same in/out buffer)  
 
 ## Sample Application
 ``` C
@@ -110,33 +113,34 @@ int main(int argc, char **argv)
 
 ## Output
 The above application outputs the following:   
-``` Org
-| ENCRYPTION             | DECRYPTION             |
-|------------------------|------------------------|
-| Submitting 10 jobs...  | Submitting 10 jobs...  |
-| Submitting job 0       | Submitting job 0       |
-| Recieved NULL          | Recieved job!          |
-| Submitting job 1       | Submitting job 1       |
-| Recieved NULL          | Recieved job!          |
-| Submitting job 2       | Submitting job 2       |
-| Recieved NULL          | Recieved job!          |
-| Submitting job 3       | Submitting job 3       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 4       | Submitting job 4       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 5       | Submitting job 5       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 6       | Submitting job 6       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 7       | Submitting job 7       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 8       | Submitting job 8       |
-| Recieved job!          | Recieved job!          |
-| Submitting job 9       | Submitting job 9       |
-| Recieved job!          | Recieved job!          |
-| Flushing scheduler...  | Flushing scheduler...  |
-| Got flushed job        | Received 10 jobs total!|
-| Got flushed job        |                        |
-| Got flushed job        |                        |
-| Received 10 jobs total!|                        |
+```
+                       | ENCRYPTION              | DECRYPTION              |
+                       |-------------------------|-------------------------|
+                       | Submitting 10 jobs...   | Submitting 10 jobs...   |
+                       | Submitting job 0        | Submitting job 0        |
+                       | Recieved NULL           | Recieved job!           | <- First job back
+                       | Submitting job 1        | Submitting job 1        |
+                       | Recieved NULL           | Recieved job!           |
+                       | Submitting job 2        | Submitting job 2        |
+                       | Recieved NULL           | Recieved job!           |
+                       | Submitting job 3        | Submitting job 3        |
+     First job back -> | Recieved job!           | Recieved job!           |
+                       | Submitting job 4        | Submitting job 4        |
+                       | Recieved job!           | Recieved job!           |
+                       | Submitting job 5        | Submitting job 5        |
+                       | Recieved job!           | Recieved job!           |
+                       | Submitting job 6        | Submitting job 6        |
+                       | Recieved job!           | Recieved job!           |
+                       | Submitting job 7        | Submitting job 7        |
+                       | Recieved job!           | Recieved job!           |
+                       | Submitting job 8        | Submitting job 8        |
+                       | Recieved job!           | Recieved job!           |
+                       | Submitting job 9        | Submitting job 9        |
+                       | Recieved job!           | Recieved job!           |
+                       | Flushing scheduler...   | Flushing scheduler...   |
+                       | Got flushed job         | Received 10 jobs total! |
+                       | Got flushed job         |                         |
+                       | Got flushed job         |                         |
+                       | Received 10 jobs total! |                         |
+
 ```
