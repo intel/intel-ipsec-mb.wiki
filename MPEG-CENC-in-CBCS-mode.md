@@ -28,7 +28,7 @@ Other `IMB_JOB` fields of note:
 `hash_alg ` set to IMB_AUTH_NULL if no authentication is being performed. In this case the chain_order field does not matter.  
 `msg_len_to_cipher_in_bytes` set to the full length of the buffer to be processed.  
 `src` pointer to first block to be encrypted/decrypted.  
-`dst` pointer to output buffer (CBCS assumes in-place processing (i.e. same in/out buffer)  
+`dst` pointer to output buffer - CBCS assumes in-place processing (i.e. same in/out buffer)  
 
 ## Sample Application
 ``` C
@@ -40,6 +40,7 @@ int main(int argc, char **argv)
 {
     IMB_MGR *p_mgr = NULL;
     IMB_JOB *job = NULL;
+    IMB_ARCH arch;
     uint64_t flags = 0;
     uint32_t enc_keys[11*4] __attribute__((aligned(16))); // 16 byte keys * 11 rounds
     uint32_t dec_keys[11*4] __attribute__((aligned(16)));
@@ -56,8 +57,28 @@ int main(int argc, char **argv)
         return EXIT_FAILURE;
     }
 
-    /* initialize SSE mb_mgr */
-    init_mb_mgr_sse(p_mgr);
+    /* initialize mb_mgr */
+    init_mb_mgr_auto(p_mgr, &arch);
+    switch(arch) {
+    case IMB_ARCH_NOAESNI:
+            printf("Using NOAESNI interface\n");
+            break;
+    case IMB_ARCH_SSE:
+            printf("Using SSE interface\n");
+            break;
+    case IMB_ARCH_AVX:
+            printf("Using AVX interface\n");
+            break;
+    case IMB_ARCH_AVX2:
+            printf("Using AVX2 interface\n");
+            break;
+    case IMB_ARCH_AVX512:
+            printf("Using AVX512 interface\n");
+            break;
+    default:
+            printf("Error: No supported interface detected!\n");
+            return EXIT_FAILURE;
+    }
 
     /* expand aes-128 key */
     IMB_AES_KEYEXP_128(p_mgr, aes_key, enc_keys, dec_keys);
@@ -116,6 +137,7 @@ The above application outputs the following:
 ```
                        | ENCRYPTION              | DECRYPTION              |
                        |-------------------------|-------------------------|
+                       | Using SSE interface     | Using SSE interface     |
                        | Submitting 10 jobs...   | Submitting 10 jobs...   |
                        | Submitting job 0        | Submitting job 0        |
                        | Recieved NULL           | Recieved job!           | <- First job back
