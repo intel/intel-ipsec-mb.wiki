@@ -11,8 +11,14 @@
 -	See `./ipsec_perf -h` for more information
 -	Use `ipsec_diff_tool.py` to compare two result files `./ipsec_diff_tool.py file_1.txt file_2.txt`
 -	To display results in form of a linear equation (slope & intercept): `./ipsec_diff_tool.py -a file_1.txt`
--	The performance of a specific algorithm can be benchmarked using --cipher-algo, --hash-algo and --aead-algo.
-
+-	The performance of a specific algorithm can be benchmarked using --cipher-algo, --hash-algo and --aead-algo
+-	Example 1: run AES-GCM cipher suite 30,000 times on 16kB buffer exercising AVX512 implementation    
+        `./ipsec_perf --aead-algo aes-gcm-128 --arch AVX512`    
+        Displays data in two columns, the first column includes packet sizes and the second one CPU cycles spent processing corresponding packet size.
+-	Example 2: run AEAD Chacha20-Poly1305 cipher suite 30,000 times on 16kB buffer exercising AVX512 implementation    
+        `./ipsec_perf --aead-algo chacha20-poly1305 --arch AVX512 --job-size 16384 --job-iter 30000`    
+        Displays number of CPU cycles spent processing single buffer size.
+-	See `./ipsec_perf --help` for more options
 # Windows
 ## Steps to compile perf/LibPerfApp tools:
 -	Compile the library first with simple `nmake /f win_x64.mak`
@@ -28,4 +34,11 @@
 -	Use `ipsec_diff_tool.py` to compare two result files `ipsec_diff_tool.py file_1.txt file_2.txt`
 -	To display results in form of a linear equation (slope & intercept): `ipsec_diff_tool.py -a file_1.txt`
 -	The performance of a specific algorithm can be benchmarked using --cipher-algo, --hash-algo and --aead-algo.
+-	Example 1: run AES-GCM cipher suite 30,000 times on 16kB buffer exercising AVX512 implementation    
+        `./ipsec_perf --aead-algo aes-gcm-128 --arch AVX512`    
+        Displays data in two columns, the first column includes packet sizes and the second one CPU cycles spent processing corresponding packet size.
+-	Example 2: run AEAD Chacha20-Poly1305 cipher suite 30,000 times on 16kB buffer exercising AVX512 implementation    
+        `./ipsec_perf --aead-algo chacha20-poly1305 --arch AVX512 --job-size 16384 --job-iter 30000`    
+        Displays number of CPU cycles spent processing single buffer size.
+-	See `./ipsec_perf --help` for more options
 
