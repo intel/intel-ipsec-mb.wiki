@@ -15,7 +15,7 @@ In the example below we are expanding keys into AES round keys, CTR uses only en
  
 `cipher_text` expected cipher text output, i.e. encrypted plain text with use of encrypt_key and iv. 
 
- `iv` Is the initialisation vector.
+ `iv` is the initialisation vector.
 
 ## Sample Application
 
