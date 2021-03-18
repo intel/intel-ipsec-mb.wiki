@@ -1,3 +1,6 @@
+ **Note:** For versions > v0.55 much of the `ipsec_perf` tool's functionality has been moved to the `ipsec_perf_tool.py` script.   
+Please see the [ipsec_perf_tool.py](https://github.com/intel/intel-ipsec-mb/wiki/LibPerfApp/#ipsec_perf_toolpy-script-versions--v055) section below for more information.
+
 # Linux
 ## Steps to compile perf/LibPerfApp tools:
 -	Compile the library first with simple `make`
@@ -41,4 +44,19 @@
         `./ipsec_perf --aead-algo chacha20-poly1305 --arch AVX512 --job-size 16384 --job-iter 30000`    
         Displays number of CPU cycles spent processing single buffer size.
 -	See `./ipsec_perf --help` for more options
+
+# ipsec_perf_tool.py script (versions > v0.55)
+For versions > v0.55, the `ipsec_perf` tool supports benchmarking specific algorithms **_only_**. To benchmark multiple algorithms, the `ipsec_perf_tool.py` script should be used. This acts as a wrapper script around the updated `ipsec_perf` tool to provide extra functionality while maintaining compatibility with the `ipsec_diff_tool.py` to parse and display results.   
+
+## Running the ipsec_perf_tool.py script:   
+-	For example, to benchmark all cipher, hash and AEAD algorithms on all available architectures:    
+	`ipsec_perf_tool.py > file.txt`
+-	To benchmark all cipher algorithms in encrypt direction using SSE and AVX architectures:    
+	`ipsec_perf_tool.py -t cipher-only -d encrypt -a SSE -a AVX > file.txt`
+-	To benchmark all cipher-hash combinations using AVX512 architecture:    
+	`ipsec_perf_tool.py -t cipher-hash-all -a AVX512 > file.txt`
+-	To distribute algorithm benchmarks across a range of cores from 2 to 10:    
+	`ipsec_perf_tool.py -c 2-10 > file.txt`
+-	To display results in form of a linear equation (slope & intercept): `ipsec_diff_tool.py -a file.txt`
+-	For more information: `ipsec_perf_tool.py -h`
 
