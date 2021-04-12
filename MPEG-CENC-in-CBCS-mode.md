@@ -24,6 +24,10 @@ cipher_mode = IMB_CIPHER_CBCS_1_9
 cipher_direction = IMB_DIR_DECRYPT
 chain_order = IMB_ORDER_HASH_CIPHER  
 ```
+
+**Note:** For versions after v0.55, the `cipher_fields.CBCS.next_iv` job field must also be set by the application.   
+This should point to a 16 byte buffer which is used by the library to the store the last ciphertext block. This can then be used as the next IV to preserve context between library calls if needed.
+
 Other `IMB_JOB` fields of note:   
 `hash_alg ` set to IMB_AUTH_NULL if no authentication is being performed. In this case the chain_order field does not matter.  
 `msg_len_to_cipher_in_bytes` set to the full length of the buffer to be processed.  
@@ -48,6 +52,11 @@ int main(int argc, char **argv)
     int i, num_jobs = 10, jobs_rx = 0;
     uint8_t aes_key[16] = {0}; // 128b key
     uint8_t iv[16] = {0}; // 128b key
+#if IMB_VERSION_NUM > IMB_VERSION(0, 55, 0)
+    uint8_t next_iv[16] = {0}; // buffer to store last cipher block                                                                                                                                                                                
+                               // to be used as next IV  
+                               // unused in this example                                                                                                                                                                                          
+#endif
 
     /* allocate multi-buffer manager */
     p_mgr = alloc_mb_mgr(flags);
@@ -107,6 +116,9 @@ int main(int argc, char **argv)
         job->cipher_start_src_offset_in_bytes = 0;
         job->msg_len_to_cipher_in_bytes = sizeof(buf);
         job->hash_alg = IMB_AUTH_NULL;
+#if IMB_VERSION_NUM > IMB_VERSION(0, 55, 0)
+        job->cipher_fields.CBCS.next_iv = next_iv;
+#endif
 
         printf("Submitting job %i\n", i);
         job = IMB_SUBMIT_JOB(p_mgr);
