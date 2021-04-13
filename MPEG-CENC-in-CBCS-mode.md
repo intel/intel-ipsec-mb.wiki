@@ -26,7 +26,7 @@ chain_order = IMB_ORDER_HASH_CIPHER
 ```
 
 **Note:** For versions after v0.55, the `cipher_fields.CBCS.next_iv` job field must also be set by the application.   
-This should point to a 16 byte buffer which is used by the library to the store the last ciphertext block. This can then be used as the next IV to preserve context between library calls if needed.
+This should point to a 16 byte buffer which is used by the library to store the last ciphertext block. This can then be used as the next IV to preserve context between library calls if needed.
 
 Other `IMB_JOB` fields of note:   
 `hash_alg ` set to IMB_AUTH_NULL if no authentication is being performed. In this case the chain_order field does not matter.  
