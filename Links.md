@@ -9,6 +9,7 @@
 * [Agner Fog Research/Software Optimizations](https://www.agner.org/optimize/)
 * [Accelerate SHA256 up to 8x (over 3 GB/s per core) with AVX512](https://blog.minio.io/accelerate-sha256-up-to-8x-over-3-gb-s-per-core-with-avx512-a0b1d64f78f)
 * [From The Desk Of The CTO: Upgrade To Skylake For 2X vRouter IPsec VPN Performance](https://www.6wind.com/from-the-desk-of-the-cto-upgrade-to-skylake-for-2x-vrouter-ipsec-vpn-performance/)
+* [Cryptography Processing with 3rd Gen Intel Xeon Scalable Processors](http://goto.intel.com/cryptowp)
 
 # Tools
 * [Intel® Software Development Emulator](https://software.intel.com/en-us/articles/intel-software-development-emulator)
