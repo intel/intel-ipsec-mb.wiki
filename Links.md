@@ -28,3 +28,4 @@
 * [CRC Computation Library](https://github.com/intel/soft-crc)
 * [6WINDGate Processor SDK » Intel Multi-Buffer Crypto » Overview](https://doc.6wind.com/6wg-mds/processor-sdk/crypto-multibuffer/overview.html)
 * [Building Software Acceleration Features in the Intel® Quick Assist Technology (Intel® QAT) Engine for OpenSSL* 1.1.1](https://software.intel.com/content/www/us/en/develop/articles/building-software-acceleration-features-in-the-intel-qat-engine-for-openssl.html)
+* [WordPress* Tuning Guide on 3rd Generation Intel(R) Xeon(R) Scalable Processors](https://software.intel.com/content/dam/develop/external/us/en/documents/WordPress-Tuning-Guide-on-3rd-Generation-Intel-Xeon-Scalable-Processors.pdf)
