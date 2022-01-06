@@ -6,7 +6,9 @@ intel-ipsec-mb also provides multiple algorithm implementations for GCM and AESN
 
 Further development and maintenance of ZUC, SNOW3G and KASUMI implementations will only take place within intel-ipsec-mb library.
 
-From intel-ipsec-mb version 1.1 and DPDK version 20.11, using the DPDK AESNI MB PMD is recommended to get maximum performance (instead of ZUC, SNOW3G and KASUMI PMDs). The AESNI MB PMD uses the intel-ipsec-mb job API and supports wireless algorithm mixing (e.g. SNOW3G-UEA2 cipher algorithm + ZUC-EIA3 hash algorithm).
+## SNOW3G, ZUC and KASUMI with Library Version 1.1+ and DPDK 21.11+
+
+From intel-ipsec-mb version 1.1 and DPDK version 21.11, using the DPDK AESNI MB PMD is recommended to get maximum performance (instead of ZUC, SNOW3G and KASUMI PMDs). The AESNI MB PMD uses the intel-ipsec-mb job API and supports wireless algorithm mixing (e.g. SNOW3G-UEA2 cipher algorithm + ZUC-EIA3 hash algorithm).
 
 In order to use this PMD on any DPDK application, use the following command line:
 
@@ -14,7 +16,9 @@ In order to use this PMD on any DPDK application, use the following command line
 
 For more information about using the PMD, go to: https://doc.dpdk.org/guides/cryptodevs/aesni_mb.html
 
-In order to facilitate scaling, the DPDK crypto scheduler can be used to encrypt/authenticate on multiple cores simultaneously.
+## Multi-core Scaling with DPDK Crypto Scheduler
+
+In order to facilitate scaling, the DPDK crypto scheduler can be used to encrypt/authenticate on multiple cores simultaneously. The benefit of using the scheduler is fixed cost of crypto from the application perspective and ability to scale the throughput.
 
 The following command line creates 4 AESNI-MB PMD instances and 1 scheduler PMD instance which distributes the crypto operations among the different CPU cores and runs the DPDK crypto performance application to benchmark SNOW3G-UEA2 + SNOW3G-UIA2 on 700B packets, using cores 6-9:
 
@@ -52,3 +56,19 @@ Make sure to apply the following patches in this order to avoid extra conflicts.
 In addition, there are two extra patches to support version 0.53 in AESNI MB/GCM PMDs, supporting other TLS algorithms:
 * AESNI MB PMD: http://patches.dpdk.org/patch/66307/
 * AESNI GCM PMD: http://patches.dpdk.org/patch/66308/
+
+***
+
+**Q:** What PMD to use for ZUC and SNOW3G with intel-ipsec-mb v1.1 and DPDK 21.11?
+
+**A:** AESNI PMD provides better performance in this case. Consolidation of ZUC, SNOW3G and KASUMI PMDs into AESNI PMD is in progress.
+* [More about AESNI PMD](https://doc.dpdk.org/guides/cryptodevs/aesni_mb.html)
+***
+
+**Q:** When one would use DPDK crypto scheduler?
+
+**A:** It may be beneficial to use the crypto scheduler when
+* application was architected to work with a hardware accelerator (asynchronous mode of operation) and it assumes "fixed" cost of crypto offload
+* there is no core scaling capability in the application or it has some restrictions
+Note: number of cores dedicated for crypto operations can be tuned for given application/algorithm
+* [More about DPDK crypto scheduler](https://doc.dpdk.org/guides/cryptodevs/scheduler.html)
