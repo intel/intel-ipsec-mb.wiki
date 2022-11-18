@@ -3,6 +3,9 @@
 ## Introduction
 The intel-ipsec-mb library can be used to accelerate MPEG Common Encryption (CENC) in “cbcs” mode by leverage SIMD instructions to process multiple buffers in parallel. Currently SSE and AVX instruction sets are supported to encrypt / decrypt either 4 or 8 buffers concurrently using the 1:9 crypt:skip pattern.  
 
+## Related Publications
+[Multi-buffer AVX-512 Accelerated Parallelization of CBCS Common Encryption Mode](https://networkbuilders.intel.com/solutionslibrary/multi-buffer-avx-512-accelerated-parallelization-of-cbcs-common-encryption-mode) Combining crypto enhancements on the latest Intel® Xeon® Processors with optimized software implementations can dramatically accelerate MPEG DRM encryption. This reduces the processing resource requirements of the “packager” and reduces the total cost of ownership for an over-the-top service.
+
 ## API Overview
 AES-CBCS is done through the library’s asynchronous API (“job” API). The application submits multiple jobs to the library to be processed and jobs are returned in order. When the jobs are returned, depends on the underlying implementation and size of the jobs. Please refer to the [Fast Multi-buffer IPsec Implementations on Intel® Architecture Processors](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/fast-multi-buffer-ipsec-implementations-ia-processors-paper.pdf) whitepaper for more information on the job API and multi-buffer processing.
 ### Encryption
