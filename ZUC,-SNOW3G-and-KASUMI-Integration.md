@@ -16,6 +16,21 @@ In order to use this PMD on any DPDK application, use the following command line
 
 For more information about using the PMD, go to: https://doc.dpdk.org/guides/cryptodevs/aesni_mb.html
 
+## Issues with DPDK 21.11 and prior releases
+
+It is recommended to use DPDK 22.03 onwards, due to some issues that were fixed just after v21.11 was released.
+If DPDK 21.11 needs to be used, the following two options are recommended:
+- Use the latest stable release (21.11.3 at the time of the edition of this page): https://fast.dpdk.org/rel/dpdk-21.11.3.tar.xz
+- Apply the following patches on top of 21.11:
+
+	+ http://patchwork.dpdk.org/project/dpdk/patch/20220221133946.2023823-1-roy.fan.zhang@intel.com/
+	+ http://patchwork.dpdk.org/project/dpdk/patch/20220223160116.736804-2-pablo.de.lara.guarch@intel.com/
+	+ http://patchwork.dpdk.org/project/dpdk/patch/20220223160116.736804-3-pablo.de.lara.guarch@intel.com/
+	+ http://patchwork.dpdk.org/project/dpdk/patch/20220223160116.736804-4-pablo.de.lara.guarch@intel.com/
+	+ http://patchwork.dpdk.org/project/dpdk/patch/20220223160116.736804-5-pablo.de.lara.guarch@intel.com/
+
+
+
 ## Multi-core Scaling with DPDK Crypto Scheduler
 
 In order to facilitate scaling, the DPDK crypto scheduler can be used to encrypt/authenticate on multiple cores simultaneously. The benefit of using the scheduler is fixed cost of crypto from the application perspective and ability to scale the throughput.
