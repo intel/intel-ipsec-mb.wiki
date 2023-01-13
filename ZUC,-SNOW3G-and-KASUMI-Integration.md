@@ -18,7 +18,14 @@ For more information about using the PMD, go to: https://doc.dpdk.org/guides/cry
 
 ## Issues with DPDK 21.11 and prior releases
 
-It is recommended to use DPDK 22.03 onwards, due to some issues that were fixed just after v21.11 was released.
+DPDK 21.11 and prior releases might generate wrong authentication tags due to a wrong offset calculation.
+The following DPDK versions are affected:
+- DPDK version <= 21.11
+
+The following DPDK versions are OK:
+- DPDK stable version >= 21.11.1
+- DPDK version >= 22.03
+
 If DPDK 21.11 needs to be used, the following two options are recommended:
 - Use the latest stable release (21.11.3 at the time of the edition of this page): https://fast.dpdk.org/rel/dpdk-21.11.3.tar.xz
 - Apply the following patches on top of 21.11:
