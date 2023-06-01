@@ -1,9 +1,5 @@
 # Intel(R) Multi-Buffer Crypto for IPsec Library - Test Applications
 
-## Contents
-- Overview
-- Test application names and location history
-
 ## Overview
 The [test](https://github.com/intel/intel-ipsec-mb/tree/main/test) directory contains multiple applications for testing the Intel(R) Multi-Buffer Crypto for IPsec Library.
 Applications perform various types of testing such as Known Answer Tests (KAT), API input validation, fuzz testing and more.
