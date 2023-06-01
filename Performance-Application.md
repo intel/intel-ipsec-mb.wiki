@@ -1,3 +1,11 @@
+# Intel(R) Multi-Buffer Crypto for IPsec Library - Performance Application
+
+## Overview
+The performance application is used to measure the performance of all supported algorithms in the Intel(R) Multi-Buffer Crypto for IPsec Library.
+The application accepts a user specified algorithm as an input, and outputs the number of CPU cycles taken to process a range of buffer sizes for that algorithm. By default, all supported architectural implementations (e.g. SSE, AVX, AVX2 & AVX512) are exercised. The perf directory also contains scripts to add extra functionality to the application, and to post process the results.  
+
+See below for more information on application usage.
+
  **Notes:** 
 - For versions > v1.3, the performance application has been renamed from `ipsec_perf` to `imb-perf`.  
 The new name will be used throughout this article, but all command line arguments are backward compatible.
