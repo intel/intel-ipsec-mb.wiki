@@ -26,8 +26,10 @@
 * [ISA-L Crypto](https://github.com/01org/isa-l_crypto)
 * [Intelligent Storage Acceleration Library ISA-L](https://github.com/01org/isa-l)
 * [Intel(R) RDT Software Package](https://github.com/intel/intel-cmt-cat)
-* [CRC Computation Library](https://github.com/intel/soft-crc)
+* [CRC Computation Library](https://github.com/intel/soft-crc) **NOTE** This library has been deprecated. Please use _intel-ipsec-mb_ or _isa-l_ for CRC computations.
 * [6WINDGate Processor SDK » Intel Multi-Buffer Crypto » Overview](https://doc.6wind.com/6wg-mds/processor-sdk/crypto-multibuffer/overview.html)
 * [Building Software Acceleration Features in the Intel® Quick Assist Technology (Intel® QAT) Engine for OpenSSL* 1.1.1](https://software.intel.com/content/www/us/en/develop/articles/building-software-acceleration-features-in-the-intel-qat-engine-for-openssl.html)
 * [WordPress* Tuning Guide on 3rd Generation Intel(R) Xeon(R) Scalable Processors](https://software.intel.com/content/dam/develop/external/us/en/documents/WordPress-Tuning-Guide-on-3rd-Generation-Intel-Xeon-Scalable-Processors.pdf)
 * [TOP 1 MILLION SITES SECURITY ANALYSIS](https://crawler.ninja/)
+* [pfSense Plus Software Version 23.05 Release Candidate](https://www.netgate.com/blog/pfsense-plus-software-version-23.05-rc-now-available) pfSense Plus software now includes support for cryptographic acceleration through the Multi-Buffer Crypto for IPsec Library
+* [Optimizing Non-Sequential Data Processing Applications](doc/other/optimizing-non-sequential-data-processing-applications-323654.pdf)
