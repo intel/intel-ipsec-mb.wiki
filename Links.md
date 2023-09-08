@@ -1,3 +1,6 @@
+# NIST CAVP
+* [v1.4](https://github.com/intel/intel-ipsec-mb/releases/tag/v1.4) release certificate [Cryptographic Algorithm Validation Program CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=16695)
+* [v1.3](https://github.com/intel/intel-ipsec-mb/releases/tag/v1.3) release certificate [Cryptographic Algorithm Validation Program CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=15442)
 # Articles/Resources
 * [Intel® Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/)
 * [Intel® ISA Extensions](https://software.intel.com/en-us/isa-extensions)
@@ -31,5 +34,5 @@
 * [Building Software Acceleration Features in the Intel® Quick Assist Technology (Intel® QAT) Engine for OpenSSL* 1.1.1](https://software.intel.com/content/www/us/en/develop/articles/building-software-acceleration-features-in-the-intel-qat-engine-for-openssl.html)
 * [WordPress* Tuning Guide on 3rd Generation Intel(R) Xeon(R) Scalable Processors](https://software.intel.com/content/dam/develop/external/us/en/documents/WordPress-Tuning-Guide-on-3rd-Generation-Intel-Xeon-Scalable-Processors.pdf)
 * [TOP 1 MILLION SITES SECURITY ANALYSIS](https://crawler.ninja/)
-* [pfSense Plus Software Version 23.05 Release Candidate](https://www.netgate.com/blog/pfsense-plus-software-version-23.05-rc-now-available) pfSense Plus software now includes support for cryptographic acceleration through the Multi-Buffer Crypto for IPsec Library
+* [pfSense Plus Software Version 23.05 Release Candidate](https://www.netgate.com/blog/pfsense-plus-software-version-23.05-rc-now-available) pfSense Plus software now includes support for cryptographic acceleration through the Multi-Buffer Crypto for IPsec Library - [Cryptographic Accelerator Support](https://docs.netgate.com/pfsense/en/latest/hardware/cryptographic-accelerators.html)
 * [Optimizing Non-Sequential Data Processing Applications](doc/other/optimizing-non-sequential-data-processing-applications-323654.pdf)
