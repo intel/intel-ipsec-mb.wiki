@@ -1,4 +1,5 @@
 # NIST CAVP
+* [v1.5](https://github.com/intel/intel-ipsec-mb/releases/tag/v1.5) release certificate [Cryptographic Algorithm Validation Program CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=17278)
 * [v1.4](https://github.com/intel/intel-ipsec-mb/releases/tag/v1.4) release certificate [Cryptographic Algorithm Validation Program CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=16695)
 * [v1.3](https://github.com/intel/intel-ipsec-mb/releases/tag/v1.3) release certificate [Cryptographic Algorithm Validation Program CAVP](https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=15442)
 # Resources
@@ -28,6 +29,8 @@
 * [ISA-L Crypto](https://github.com/01org/isa-l_crypto)
 * [Intelligent Storage Acceleration Library ISA-L](https://github.com/01org/isa-l)
 * [CRC Computation Library](https://github.com/intel/soft-crc) **NOTE** This library has been deprecated. Please use _intel-ipsec-mb_ or _isa-l_ for CRC computations.
+* [Boosting IPsec and VPN Performance in pfSense Software with IIMB]
+(https://2023.asiabsdcon.org/program/_p05b/paper.pdf)
 
 # Interesting
 * [Intel(R) RDT Software Package](https://github.com/intel/intel-cmt-cat)
@@ -41,3 +44,6 @@
 * [Emacs Wiki](https://www.emacswiki.org/)
 * [GDB Command Reference](http://visualgdb.com/gdbreference/commands)
 * [checksec.sh](http://trapkit.de/tools/checksec.html)
+* [Compiler Explorer](https://godbolt.org/)
+* [Quick Bench](https://quick-bench.com/)
+* [Pin-based Constant Execution Checker (Pin-based CEC)](https://github.com/intel/pin-based-cec)
