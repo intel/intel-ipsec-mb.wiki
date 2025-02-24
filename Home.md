@@ -25,3 +25,8 @@ Key differentiating features:
 ![FreeBSD](https://github.com/intel/intel-ipsec-mb/actions/workflows/freebsd.yml/badge.svg)
 [![Coverity Status](https://scan.coverity.com/projects/16449/badge.svg)](https://scan.coverity.com/projects/intel-ipsec-mb)
 
+# Packaging Status
+
+More details can be found [here](https://repology.org/project/intel-ipsec-mb/versions).
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/intel-ipsec-mb.svg)](https://repology.org/project/intel-ipsec-mb/versions)
