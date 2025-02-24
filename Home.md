@@ -27,6 +27,6 @@ Key differentiating features:
 
 # Packaging Status
 
-More details can be found [here](https://repology.org/project/intel-ipsec-mb/versions).
-
 [![Packaging status](https://repology.org/badge/vertical-allrepos/intel-ipsec-mb.svg)](https://repology.org/project/intel-ipsec-mb/versions)
+
+Package details also available on [rpmfind.net](https://rpmfind.net/linux/rpm2html/search.php?query=intel-ipsec-mb(x86-64)) and [pkgs.org](https://pkgs.org/download/intel-ipsec-mb).
