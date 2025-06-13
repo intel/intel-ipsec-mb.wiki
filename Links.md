@@ -8,6 +8,7 @@
 * [Intel® ISA Extensions](https://software.intel.com/en-us/isa-extensions)
 * [Intel® 64 and IA-32 Architectures Software Developer Manuals](https://software.intel.com/en-us/articles/intel-sdm)
 * [Intel® Advanced Vector Extensions 10.2 (Intel® AVX10.2) Architecture Specification](https://www.intel.com/content/www/us/en/content-details/828965/intel-advanced-vector-extensions-10-2-intel-avx10-2-architecture-specification.html)
+* [Cryptography Processing with 3rd Gen Intel® Xeon Scalable Processors](https://www.intel.com/content/dam/www/central-libraries/us/en/documents/cryptography-processing-with-3rd-gen-intel-xeon-scalable-processors-19-may-2021.pdf)
 * [Wikipedia/Block cipher mode of operation](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation)
 * [Wikipedia/HMAC](https://en.wikipedia.org/wiki/HMAC)
 * [Wikipedia/Karatsuba algorithm](https://en.wikipedia.org/wiki/Karatsuba_algorithm)
@@ -32,8 +33,7 @@
 * [ISA-L Crypto](https://github.com/01org/isa-l_crypto)
 * [Intelligent Storage Acceleration Library ISA-L](https://github.com/01org/isa-l)
 * [CRC Computation Library](https://github.com/intel/soft-crc) **NOTE** This library has been deprecated. Please use _intel-ipsec-mb_ or _isa-l_ for CRC computations.
-* [Boosting IPsec and VPN Performance in pfSense Software with IIMB]
-(https://2023.asiabsdcon.org/program/_p05b/paper.pdf)
+* [Boosting IPsec and VPN Performance in pfSense Software with IIMB](https://2023.asiabsdcon.org/program/_p05b/paper.pdf)
 
 # Interesting
 * [Intel(R) RDT Software Package](https://github.com/intel/intel-cmt-cat)
