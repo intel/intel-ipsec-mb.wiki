@@ -7,6 +7,7 @@
 * [Intel® Intrinsics Guide](https://software.intel.com/sites/landingpage/IntrinsicsGuide/)
 * [Intel® ISA Extensions](https://software.intel.com/en-us/isa-extensions)
 * [Intel® 64 and IA-32 Architectures Software Developer Manuals](https://software.intel.com/en-us/articles/intel-sdm)
+* [Intel® Advanced Vector Extensions 10.2 (Intel® AVX10.2) Architecture Specification](https://www.intel.com/content/www/us/en/content-details/828965/intel-advanced-vector-extensions-10-2-intel-avx10-2-architecture-specification.html)
 * [Wikipedia/Block cipher mode of operation](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation)
 * [Wikipedia/HMAC](https://en.wikipedia.org/wiki/HMAC)
 * [Wikipedia/Karatsuba algorithm](https://en.wikipedia.org/wiki/Karatsuba_algorithm)
