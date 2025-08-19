@@ -14,6 +14,7 @@
 * [Wikipedia/Karatsuba algorithm](https://en.wikipedia.org/wiki/Karatsuba_algorithm)
 * [Agner Fog Research/Software Optimizations](https://www.agner.org/optimize/)
 * [Intel® AVX-512 - Instruction Set for Packet Processing](https://builders.intel.com/docs/networkbuilders/intel-avx-512-instruction-set-for-packet-processing-technology-guide-1645717553.pdf)
+* [Constructions based on the AES round and polynomial multiplication that are efficient on modern processor architectures](https://csrc.nist.gov/csrc/media/Presentations/2023/constructions-based-on-the-aes-round/images-media/sess-5-gueron-bcm-workshop-2023.pdf)
 # Articles
 * [6WINDGate Processor SDK » Intel Multi-Buffer Crypto » Overview](https://doc.6wind.com/6wg-mds/processor-sdk/crypto-multibuffer/overview.html)
 * [Building Software Acceleration Features in the Intel® Quick Assist Technology (Intel® QAT) Engine for OpenSSL* 1.1.1](https://software.intel.com/content/www/us/en/develop/articles/building-software-acceleration-features-in-the-intel-qat-engine-for-openssl.html)
