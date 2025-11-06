@@ -27,6 +27,10 @@ Workshop on Real-World Cryptography Stanford University Jan. 9-11, 2013
 
 [Optimized Galois-Counter Mode on Intel® Architecture Processors](doc/optimized-gcm-implementation.pdf)
 
+# Post Quantum Cryptography (PQC)
+
+[Post-Quantum Cryptography: Accelerating Open Quantum Safe Library with Intel® AVX-512 Keccak 1600 Implementation](https://builders.intel.com/solutionslibrary/post-quantum-cryptography-accelerating-open-quantum-safe-library-with-intel-avx-512-keccak-1600-implementation) This document is intended for organizations and individuals who have incorporated Post-Quantum Cryptography into their solutions through the Open Quantum Safe liboqs library.
+
 # AES-CBCS
 
 [Multi-buffer AVX-512 Accelerated Parallelization of CBCS Common Encryption Mode](doc/multi-buffer-avx-512-accelerated-parallelization-of-cbcs-common-encryption-mode-1668592336.pdf) Combining crypto enhancements on the latest Intel® Xeon® Processors with optimized software implementations can dramatically accelerate MPEG DRM encryption. This reduces the processing resource requirements of the “packager” and reduces the total cost of ownership for an over-the-top service.
