@@ -25,6 +25,8 @@ describe a few versions of optimized code with performance data.
 [AES-GCM for Efficient Authenticated Encryption – Ending the Reign of HMAC-SHA-1?](doc/gueron.pdf)
 Workshop on Real-World Cryptography Stanford University Jan. 9-11, 2013
 
+[Intel® Advanced Encryption Standard (AES) New Instructions Set](https://www.intel.com/content/dam/develop/external/us/en/documents/aes-wp-2012-09-22-v01-165683.pdf)
+
 [Optimized Galois-Counter Mode on Intel® Architecture Processors](doc/optimized-gcm-implementation.pdf)
 
 # Post Quantum Cryptography (PQC)
